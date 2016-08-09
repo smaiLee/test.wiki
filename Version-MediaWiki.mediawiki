@@ -1,0 +1,2 @@
+=== <blockquote>Gültig ab SmartHomeNG 1.2</blockquote> ===
+= Versionsheader in MediaWiki =
