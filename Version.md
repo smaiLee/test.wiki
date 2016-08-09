@@ -1,4 +1,5 @@
-> ### Gültig ab SmartHomeNG 1.1
+> ### Gültig ab SmartHomeNG 1.2
+> [Version für SmartHomeNG 1.1](Version/c47b52b2951d8bdab8323d950dbc526a704b5ca8)
 
 # Logging
 
